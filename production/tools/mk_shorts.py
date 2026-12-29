@@ -16,9 +16,9 @@ C=[("01_Petit_Singe","Le_Petit_Singe_720p.mp4",40.9,71.8,"Hop hop hop,|petit sin
 ("13_Magie_de_Noel_amis","La_Magie_de_Noel_720p.mp4",84.0,116.6,"Qui attend|le Père Noël ?","🎁","Milo, Gaston, Lola…",(200,30,60)),
 ("14_Cest_Noel_neige","Cest_Noel_cest_Noel_720p.mp4",89.8,117.0,"Les rues|s'illuminent","❄️","Je sens que ça vient !",(0,130,90)),
 ("15_Alphabet_I_P","Leti_Alphabet_720p.mp4",58.4,95.8,"L'alphabet|de I à P","🔤","Igloo, jouet, koala…",(230,40,130)),
-("16_Compte_ballons","Compte_avec_moi_720p.mp4",62.3,100.9,"Cinq, six,|sept, huit…","🎈","On compte les ballons !",(120,70,220)),
+("16_Compte_ballons","Compte_part62_720p.mp4",0.3,38.9,"Cinq, six,|sept, huit…","⭐","Compte avec Zigo !",(120,70,220)),
 ("17_Alphabet_Q_Z","Leti_Alphabet_720p.mp4",97.4,136.4,"L'alphabet|de Q à Z","🔤","Jusqu'à la lettre Z !",(230,40,130)),
-("18_Compte_bravo","Compte_avec_moi_720p.mp4",101.8,128.6,"Et dix !|Bravo !","🎉","Tu sais compter jusqu'à 10",(120,70,220))]
+("18_Compte_bravo","Compte_part62_720p.mp4",39.8,66.6,"Et dix !|Bravo !","🎉","Tu sais compter jusqu'à 10",(120,70,220))]
 def emoji(ch,sz):
     f=ImageFont.truetype(E,109); im=Image.new("RGBA",(160,160)); ImageDraw.Draw(im).text((10,10),ch,font=f,embedded_color=True)
     return im.crop(im.getbbox()).resize((sz,sz),Image.LANCZOS)
