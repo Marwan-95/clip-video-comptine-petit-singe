@@ -18,7 +18,17 @@ C=[("01_Petit_Singe","Le_Petit_Singe_720p.mp4",40.9,71.8,"Hop hop hop,|petit sin
 ("15_Alphabet_I_P","Leti_Alphabet_720p.mp4",58.4,95.8,"L'alphabet|de I à P","🔤","Igloo, jouet, koala…",(230,40,130)),
 ("16_Compte_ballons","Compte_part62_720p.mp4",0.3,38.9,"Cinq, six,|sept, huit…","⭐","Compte avec Zigo !",(120,70,220)),
 ("17_Alphabet_Q_Z","Leti_Alphabet_720p.mp4",97.4,136.4,"L'alphabet|de Q à Z","🔤","Jusqu'à la lettre Z !",(230,40,130)),
-("18_Compte_bravo","Compte_part62_720p.mp4",39.8,66.6,"Et dix !|Bravo !","🎉","Tu sais compter jusqu'à 10",(120,70,220))]
+("18_Compte_bravo","Compte_part62_720p.mp4",39.8,66.6,"Et dix !|Bravo !","🎉","Tu sais compter jusqu'à 10",(120,70,220)),
+("19_Grenouille_mare","La_Grenouille_720p.mp4",15.8,45.6,"Dans la mare,|c'est la fête !","🐸","La grenouille met le son !",(0,170,80)),
+("20_Grenouille_canard","La_Grenouille_720p.mp4",74.7,108.0,"Le canard|arrive !","🦆","Tout le monde danse !",(0,170,80)),
+("21_Emile_voici","Emile_l_elephant_720p.mp4",2.3,41.9,"Voici|Émile !","🐘","Un grand éléphant rigolo",(90,120,230)),
+("22_Emile_tabouret","Emile_l_elephant_720p.mp4",60.5,88.6,"Émile danse|sur un tabouret","🐘","Attention, ça penche !",(90,120,230)),
+("23_Lola_cou","Lola_la_girafe_720p.mp4",13.4,44.6,"Lola a un|très long cou !","🦒","Qui voit-on tout là-haut ?",(240,150,0)),
+("24_Lola_zebre","Lola_la_girafe_720p.mp4",79.0,111.2,"Le zèbre|vient danser !","🦓","Tourne, tourne ton cou !",(240,150,0)),
+("25_Barnabe_chut","Barnabe_et_le_miel_720p.mp4",2.5,42.9,"Chut… vous|entendez ?","🐻","Barnabé a faim !",(200,110,30)),
+("26_Barnabe_lapin","Barnabe_et_le_miel_720p.mp4",78.8,119.5,"Le lapin|vient goûter !","🐰","Burp… pardon !",(200,110,30)),
+("27_Pingouin_banquise","Petit_pingouin_720p.mp4",15.2,43.8,"Petit pingouin|sur la banquise","🐧","On glisse sur la glace !",(30,140,230)),
+("28_Pingouin_phoque","Petit_pingouin_720p.mp4",73.4,107.2,"Le phoque|veut essayer !","🦭","Oups, ça glisse !",(30,140,230))]
 def emoji(ch,sz):
     f=ImageFont.truetype(E,109); im=Image.new("RGBA",(160,160)); ImageDraw.Draw(im).text((10,10),ch,font=f,embedded_color=True)
     return im.crop(im.getbbox()).resize((sz,sz),Image.LANCZOS)
