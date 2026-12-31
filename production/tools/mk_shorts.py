@@ -1,7 +1,7 @@
 import sys,subprocess
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 F="/home/user/clip/Fredoka.ttf"; E="/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
-C=[("01_Petit_Singe","Le_Petit_Singe_720p.mp4",40.9,71.8,"Hop hop hop,|petit singe !","🐒","Une comptine pour danser",(255,140,0)),
+C=[("01_Petit_Singe","Le_Petit_Singe_720p.mp4",46.3,79.8,"Hop hop hop,|petit singe !","🐒","Une comptine pour danser",(255,140,0)),
 ("02_Grenouille","La_Grenouille_720p.mp4",45.0,75.3,"Croa croa,|disco disco !","🐸","La grenouille fait la fête",(0,170,80)),
 ("03_Emile","Emile_l_elephant_720p.mp4",42.2,77.3,"Émile|l'éléphant","🐘","Une comptine pour danser",(90,120,230)),
 ("04_Lola","Lola_la_girafe_720p.mp4",45.3,77.2,"Lola|la girafe","🦒","Tourne, tourne ton cou !",(240,150,0)),
@@ -28,7 +28,8 @@ C=[("01_Petit_Singe","Le_Petit_Singe_720p.mp4",40.9,71.8,"Hop hop hop,|petit sin
 ("25_Barnabe_chut","Barnabe_et_le_miel_720p.mp4",2.5,42.9,"Chut… vous|entendez ?","🐻","Barnabé a faim !",(200,110,30)),
 ("26_Barnabe_lapin","Barnabe_et_le_miel_720p.mp4",78.8,119.5,"Le lapin|vient goûter !","🐰","Burp… pardon !",(200,110,30)),
 ("27_Pingouin_banquise","Petit_pingouin_720p.mp4",15.2,43.8,"Petit pingouin|sur la banquise","🐧","On glisse sur la glace !",(30,140,230)),
-("28_Pingouin_phoque","Petit_pingouin_720p.mp4",73.4,107.2,"Le phoque|veut essayer !","🦭","Oups, ça glisse !",(30,140,230))]
+("28_Pingouin_phoque","Petit_pingouin_720p.mp4",73.4,107.2,"Le phoque|veut essayer !","🦭","Oups, ça glisse !",(30,140,230)),
+("29_Petit_Singe_dodo","Le_Petit_Singe_720p.mp4",80.6,101.0,"Toute la jungle|danse !","🐒","Un dernier saut… au dodo !",(255,140,0))]
 def emoji(ch,sz):
     f=ImageFont.truetype(E,109); im=Image.new("RGBA",(160,160)); ImageDraw.Draw(im).text((10,10),ch,font=f,embedded_color=True)
     return im.crop(im.getbbox()).resize((sz,sz),Image.LANCZOS)

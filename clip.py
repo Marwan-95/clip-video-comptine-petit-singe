@@ -8,7 +8,7 @@ BPM = 4 * 60 / 1.88  # tempo of the sung track (one lyric line = 2 bars = 3.76 s
 BEAT = 60 / BPM
 BAR = 4 * BEAT
 TOTAL_BARS = 64
-DUR = 126.0
+DUR = 107.9
 SONG = "song.m4a"
 SR = 44100
 
@@ -34,14 +34,19 @@ c2 = ["Un perroquet vient le regarder,", "Un petit tigre veut l'imiter,",
 for i, t in enumerate(c2): add(36 + 2 * i, t, "c2")
 fin = ["Hop hop hop, petit singe !", "Tape des mains et puis balance !",
        "Hop hop hop, petit singe !", "Toute la jungle entre dans la danse !"]
-for k in range(2):
-    for i, t in enumerate(fin): add(44 + 8 * k + 2 * i, t, "fin")
+for i, t in enumerate(fin): add(44 + 2 * i, t, "fin")
+for i, t in enumerate(fin[:3]): add(52 + 2 * i, t, "fin", 4 if i == 2 else 2)  # the song's last chorus stops after 3 lines
 add(60, "Un dernier saut… et tout le monde au dodo !", "outro", 3)
 
 # ---- sync with the sung track: start time (s) of each lyric line, in order ----
-SRT = [2.391, 6.420, 11.022, 14.137, 18.372, 22.406, 25.974, 29.734, 33.583, 37.419,
-       41.479, 45.247, 49.069, 52.762, 56.513]
-LINE_T = SRT + [56.513 + 3.76 * k for k in range(1, 18)]   # regular grid after 0:56 (checked by speech recognition)
+# new recording (Le_Petit_Singe_Danse.mp3, 120 BPM): verses 4 s per line, choruses 2 s per line (speech recognition)
+LINE_T = [1.6, 4.1,
+          14.05, 18.05, 22.05, 26.05, 30.05, 34.05, 38.05, 42.05,
+          47.1, 49.1, 51.1, 53.1, 55.1, 57.1, 59.1, 61.1,
+          64.2, 68.2, 72.0, 75.4,
+          81.4, 83.4, 85.4, 87.4, 89.4, 91.4, 93.4,
+          95.4]
+RBEAT, RPHASE = 0.4995, 0.35   # real beat length and phase of the sung track
 ANCH = [(LINE_T[i], L["bar"]) for i, L in enumerate(LINES)]
 def t2bar(t):
     if t <= ANCH[0][0]: return ANCH[0][1] + (t - ANCH[0][0]) / BAR
@@ -244,7 +249,7 @@ def paste_c(dst, im, cx, cy, rot=0, alpha=1.0):
 
 def monkey_pose(t):
     """returns dict(dx, dy, sx, sy, rot) depending on lyrics."""
-    bar = t2bar(t); beat = bar * 4
+    bar = t2bar(t); beat = (t - RPHASE) / RBEAT
     L = line_at(bar)
     p = dict(dx=0, dy=0, sx=1, sy=1, rot=0)
     # default groove: small bob on beats
@@ -252,7 +257,7 @@ def monkey_pose(t):
     p["sy"] = 1 - 0.015 * (1 - bob); p["sx"] = 1 + 0.01 * (1 - bob)
     p["rot"] = 1.5 * math.sin(math.pi * beat)
     if not L: return p
-    txt = L["text"]; lb = bar - L["bar"]; lbeat = lb * 4
+    txt = L["text"]; lbeat = (t - bar2t(L["bar"])) / RBEAT; lb = lbeat / 4
     def jumps(height=70, count=None):
         ph = lbeat % 1
         if count is not None and lbeat >= count: return

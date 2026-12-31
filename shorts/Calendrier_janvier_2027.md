@@ -37,14 +37,16 @@ un Short YouTube par jour à 17h, et le même extrait sur TikTok à 20h30 (avec 
 | Sam 16 | — | Barnabé « Le lapin vient goûter » | Lola « zèbre » |
 | Dim 17 | — | — | Barnabé « lapin » |
 
-## Semaine du 18 janvier — Petit Pingouin + nouvelle comptine
+## Semaine du 18 janvier — Petit Pingouin + Petit Singe
 | Jour | YouTube 10h | Short YouTube 17h | TikTok 20h30 |
 |---|---|---|---|
 | Lun 18 | Petit pingouin | Pingouin refrain « Glisse glisse » | — |
 | Mar 19 | — | Pingouin « sur la banquise » | Pingouin refrain |
-| Mer 20 | **Nouvelle comptine (à créer)** | Short de la nouvelle comptine | Pingouin « banquise » |
-| Jeu 21 | — | Pingouin « Le phoque veut essayer » | Short nouvelle comptine |
-| Ven 22 | — | Short nouvelle comptine | Pingouin « phoque » |
+| Mer 20 | Le Petit Singe danse | Singe « Hop hop hop » | Pingouin « banquise » |
+| Jeu 21 | — | Pingouin « Le phoque veut essayer » | Singe « Hop hop hop » |
+| Ven 22 | — | Singe « Toute la jungle danse… au dodo » | Pingouin « phoque » |
+| Sam 23 | — | — | Singe « au dodo » |
+| Dim 24 | **Compilation animaux (10 min)** | — | — |
 
 À partir du 25 janvier : 2 nouvelles comptines par semaine (à créer).
 
@@ -64,8 +66,11 @@ Les TikTok de ces brouillons sont déjà programmés. Un rappel publie les YouTu
 | 6 janv. | f288cd68-8b59-4256-a15b-78ff23344bf3 | Short Pingouin refrain |
 | 6 janv. | bacaf3a6-17e8-4fd2-bc1d-b51da0c3613e | Short Pingouin banquise |
 | 6 janv. | 59058d7d-1ce9-43f3-b282-c7cdafe57ad6 | Short Pingouin phoque |
+| 7 janv. | e9d75448-983e-47f9-a0fc-92b72c2f2eb2 | Compilation animaux (10 min) |
+| 7 janv. | e3b1b72c-318a-48c1-a1a4-0765c32fcad4 | Le Petit Singe danse (chanson entière) |
+| 7 janv. | a91a834a-0032-4e3b-a970-32baeeb7738b | Short Singe « Hop hop hop » |
+| 8 janv. | 12c017fd-45d3-4034-a0d5-97d6364290ab | Short Singe « au dodo » |
 
 ## À faire de ton côté
-- Renvoyer le MP3 du **Petit Singe** (perdu avec l'ancienne machine) pour refaire son clip.
 - Vérifier la chaîne YouTube (youtube.com/verify) : ça débloque les miniatures personnalisées.
 - Dans YouTube Studio, sur chaque Short : « Vidéo associée » → la comptine en entier.
